@@ -24,9 +24,9 @@ Anatolia Aero Design, Eskişehir Teknik Üniversitesi öğrencilerinin insansız
 
 </div>
 
-<img src="https://raw.githubusercontent.com/Anatolia-Aero-Design/.github/HEAD/profile/assets/team.jpg" alt="Takım, 2026 Savaşan İHA yarışma alanında üç Gölge uçağıyla" width="100%">
+<img src="https://raw.githubusercontent.com/Anatolia-Aero-Design/.github/HEAD/profile/assets/team.jpg" alt="Takım, sahada üç Gölge uçağıyla" width="100%">
 
-<p align="center"><sub>TEKNOFEST Savaşan İHA 2026, üç Gölge ile yarışma alanında</sub></p>
+<p align="center"><sub>Takım, 2026 sezonunda üç Gölge ile sahada</sub></p>
 
 ## Başarılarımız
 
@@ -65,7 +65,7 @@ Anatolia Aero Design, Eskişehir Teknik Üniversitesi öğrencilerinin insansız
     <td width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/Anatolia-Aero-Design/.github/HEAD/profile/assets/fleet-golge.jpg" alt="Üç Gölge uçağı" width="100%"><br>
       <b>Gölge MK5</b> · 2026<br>
-      Ters V kuyruklu Savaşan İHA yarışma uçağımız.
+      Ters V kuyruklu sabit kanatlı yarışma uçağımız. Hava-hava ve hava-kara görevlerinde uçar.
     </td>
     <td width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/Anatolia-Aero-Design/.github/HEAD/profile/assets/fleet-merlin.jpg" alt="Merlin uçuşta" width="100%"><br>
@@ -94,7 +94,7 @@ Anatolia Aero Design, Eskişehir Teknik Üniversitesi öğrencilerinin insansız
     <td width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/Anatolia-Aero-Design/.github/HEAD/profile/assets/fleet-anzu.jpg" alt="Anzu'nun 3B modeli" width="100%"><br>
       <b>Anzu</b> · geliştiriliyor<br>
-      Elden atılmak üzere tasarladığımız yeni Savaşan İHA.
+      Elden atılmak üzere tasarladığımız, haç kuyruklu ve arkadan motorlu yeni uçak.
     </td>
   </tr>
 </table>
@@ -103,28 +103,16 @@ Anatolia Aero Design, Eskişehir Teknik Üniversitesi öğrencilerinin insansız
 
 ## Yazılım
 
-Savaşan İHA yarışmasında uçaklar rakiplerini otonom olarak takip edip kamerayla **sanal** olarak kilitlenir, yerdeki QR kodu dalışla okur ve ilan edilen yasak bölgelerden kaçınır. 2026 yazılımımızın ana akışı:
+Yazılım ekibi, takımın hava araçları için otonom uçuş yazılımını, görüntü işlemeyi ve yer istasyonunu geliştirir. Tasarım, aviyonik ve uçuş ekipleriyle birlikte çalışır; aynı altyapı filodaki farklı uçaklara uyarlanır.
 
-```mermaid
-flowchart LR
-    CAM[Kamera] --> IP["Görüntü işleme<br/>uçak tespiti, QR okuma"]
-    SRV[Yarışma sunucusu] <--> GCS["Yer istasyonu<br/>QGroundControl"]
-    GCS --> POS["Konum işleme<br/>filtreleme, tahmin, hedef seçimi"]
-    IP --> G[Güdüm]
-    POS --> G
-    G -->|MAVROS| AP[ArduPilot]
-    AP -->|uçuş verisi| G
-```
+| Alan | Ne işe yarar | Kullandıklarımız |
+|---|---|---|
+| Otonom uçuş | Görev yazılımı, güdüm ve uçuş kontrolüyle haberleşme | ROS 2 Jazzy, C++, Python, ArduPilot, MAVLink, MAVROS |
+| Görüntü işleme | Kameradan algılama ve takip | YOLO, OpenCV, TensorRT, NVIDIA Jetson |
+| Simülasyon | Uçuştan önce yazılımı deneme | Gazebo Harmonic, ArduPilot SITL |
+| Yer istasyonu | Görev ve telemetri arayüzü | Takımımızın QGroundControl çatalı (C++, Qt) |
 
-| Alan | Kullandıklarımız |
-|---|---|
-| Otonomi | ROS 2 Jazzy, C++, Python |
-| Uçuş kontrol | ArduPilot, MAVLink, MAVROS |
-| Görüntü işleme | YOLO, OpenCV, TensorRT, NVIDIA Jetson |
-| Simülasyon | Gazebo Harmonic, ArduPilot SITL |
-| Yer istasyonu | Takımımızın QGroundControl çatalı (C++, Qt) |
-
-Güncel yarışma kodlarımız kapalı.
+Yazılıma yeni katılanlar [aad-quests](https://github.com/Anatolia-Aero-Design/aad-quests) ile başlar. Güncel uçuş yazılımlarımız kapalıdır.
 
 ## Ekiplerimiz
 
@@ -148,6 +136,6 @@ Güncel yarışma kodlarımız kapalı.
 
 ### In English
 
-Anatolia Aero Design is the student UAV team of Eskişehir Technical University, Türkiye. Since 2011 we have designed, built and flown unmanned aircraft, from composite airframes and avionics to autonomous flight software. We won **TEKNOFEST Fighter UAV (2022)**, **TEKNOFEST TÜBİTAK International UAV (2018)** and **SAE Aero Design East (2017)**.
+Anatolia Aero Design is the student unmanned-aircraft team of Eskişehir Technical University, Türkiye. Since 2011 we have designed, built and flown our own aircraft, from aerodynamics and composite structures to avionics and autonomous flight software. We compete nationally and internationally. First-place results include **TEKNOFEST Fighter UAV (2022)**, **TEKNOFEST TÜBİTAK International UAV (2018)** and **SAE Aero Design East (2017)**.
 
-Our software uses ROS 2, ArduPilot, YOLO and Gazebo. In the Fighter UAV competition, target locks are virtual and made by camera. See our [website](https://anatoliaaerodesign.vercel.app/), or email us at [yazilim.aad@gmail.com](mailto:yazilim.aad@gmail.com).
+The software group builds autonomy, computer vision and the ground station with ROS 2, ArduPilot, YOLO and Gazebo, and adapts that work across the fleet. See our [website](https://anatoliaaerodesign.vercel.app/), or email [anatoliaaerodesign@gmail.com](mailto:anatoliaaerodesign@gmail.com).
