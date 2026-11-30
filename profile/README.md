@@ -137,12 +137,6 @@ Güncel yarışma kodlarımız kapalı.
 | **Yapısal** | Üretim, montaj ve mekanik entegrasyon |
 | **Sosyal Medya ve Sponsorluk** | Tanıtım, kurumsal kimlik ve sponsor ilişkileri |
 
-## Sponsorlarımız
-
-<a href="https://anatoliaaerodesign.vercel.app/sponsorluk">
-  <img src="https://raw.githubusercontent.com/Anatolia-Aero-Design/.github/HEAD/profile/assets/sponsors.png" alt="Ana sponsor: ETİ. Ürün sponsorları: T-Motor ve Zaxe. Destekçiler: TESA, Özzaim, Dekor, Selsil ve Gökhan İHA" width="100%">
-</a>
-
 ## Bize katıl, bize ulaş
 
 - **ESTÜ öğrencisiysen:** [takıma katıl](https://anatoliaaerodesign.vercel.app/katil)
