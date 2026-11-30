@@ -124,11 +124,7 @@ flowchart LR
 | Simülasyon | Gazebo Harmonic, ArduPilot SITL |
 | Yer istasyonu | Takımımızın QGroundControl çatalı (C++, Qt) |
 
-Güncel yarışma kodlarımız kapalı. Herkese açık repolarımızdan bazıları:
-
-- [**aad-quests**](https://github.com/Anatolia-Aero-Design/aad-quests): Linux ve Git'ten ROS 2 ve otonom sistemlere uzanan, görev tabanlı eğitim. Şablondan kendi reponu oluşturup başlayabilirsin.
-- [**AAD_Egitim**](https://github.com/Anatolia-Aero-Design/AAD_Egitim): Python, algoritma ve İHA yazılımına giriş çalışmaları.
-- [**Savasan2024**](https://github.com/Anatolia-Aero-Design/Savasan2024): 2024 Savaşan İHA kodlarımız.
+Güncel yarışma kodlarımız kapalı.
 
 ## Ekiplerimiz
 
@@ -160,4 +156,4 @@ Güncel yarışma kodlarımız kapalı. Herkese açık repolarımızdan bazılar
 
 Anatolia Aero Design is the student UAV team of Eskişehir Technical University, Türkiye. Since 2011 we have designed, built and flown unmanned aircraft, from composite airframes and avionics to autonomous flight software. We won **TEKNOFEST Fighter UAV (2022)**, **TEKNOFEST TÜBİTAK International UAV (2018)** and **SAE Aero Design East (2017)**.
 
-Our software uses ROS 2, ArduPilot, YOLO and Gazebo. In the Fighter UAV competition, target locks are virtual and made by camera. See our [website](https://anatoliaaerodesign.vercel.app/), or email us at [anatoliaaerodesign@gmail.com](mailto:anatoliaaerodesign@gmail.com).
+Our software uses ROS 2, ArduPilot, YOLO and Gazebo. In the Fighter UAV competition, target locks are virtual and made by camera. See our [website](https://anatoliaaerodesign.vercel.app/), or email us at [yazilim.aad@gmail.com](mailto:yazilim.aad@gmail.com).
