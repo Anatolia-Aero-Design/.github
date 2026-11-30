@@ -38,7 +38,7 @@ Anatolia Aero Design, Eskişehir Teknik Üniversitesi öğrencilerinin insansız
 | 🥈 | TEKNOFEST Sürü İHA | 2020 |
 | 🥈 | Future Flight Design | 2015 |
 | 🥉 | TEKNOFEST Karma Sürü Simülasyon | 2022 |
-| 🥉 | SAE Aero Design West, Micro Class (ABD) | 2016 |
+| 🥉 | SAE Aero Design (genel sıralama) | 2016 |
 
 <details>
 <summary><b>Diğer sonuçlar</b></summary>
