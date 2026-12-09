@@ -3,7 +3,7 @@
 </a>
 
 <p align="center">
-  <a href="https://anatoliaaerodesign.vercel.app/"><b>Web sitesi</b></a> ·
+  <a href="https://anatoliaaerodesign.vercel.app/">Web sitesi</a> ·
   <a href="https://anatoliaaerodesign.vercel.app/filo">Filo</a> ·
   <a href="https://instagram.com/anatoliaaerodesign">Instagram</a> ·
   <a href="https://linkedin.com/company/anatolia-aero-design/">LinkedIn</a> ·
@@ -12,36 +12,32 @@
   <a href="#in-english">English</a>
 </p>
 
-## Biz kimiz?
+## Takım
 
 Anatolia Aero Design, Eskişehir Teknik Üniversitesi öğrencilerinin insansız hava aracı takımıdır. 2011'den beri İHA tasarlıyor, üretiyor ve uçuruyoruz. Aerodinamik tasarım, kompozit üretim, aviyonik ve otonom uçuş yazılımı üzerinde birlikte çalışıyor, ulusal ve uluslararası yarışmalara katılıyoruz.
 
-<div align="center">
-
-| 2011 | 40+ | 250+ | 3 | 7 |
-|:---:|:---:|:---:|:---:|:---:|
-| Kuruluş | Takım üyesi | Mezun | Birincilik | İlk üç derecesi |
-
-</div>
+40'tan fazla üyemiz ve 250'yi aşkın mezunumuz var.
 
 <img src="https://raw.githubusercontent.com/Anatolia-Aero-Design/.github/HEAD/profile/assets/team.jpg" alt="Takım, sahada üç Gölge uçağıyla" width="100%">
 
 <p align="center"><sub>Takım, 2026 sezonunda üç Gölge ile sahada</sub></p>
 
-## Başarılarımız
+## Yarışma sicili
 
-| | Yarışma | Yıl |
+7 ilk üç derecemiz var; 3'ü birincilik.
+
+| Derece | Yarışma | Yıl |
 |:---:|---|:---:|
-| 🥇 | **TEKNOFEST Savaşan İHA** | 2022 |
-| 🥇 | **TEKNOFEST TÜBİTAK Uluslararası İHA** | 2018 |
-| 🥇 | **SAE Aero Design East** (ABD) | 2017 |
-| 🥈 | TEKNOFEST Sürü İHA | 2020 |
-| 🥈 | Future Flight Design | 2015 |
-| 🥉 | TEKNOFEST Karma Sürü Simülasyon | 2022 |
-| 🥉 | SAE Aero Design (genel sıralama) | 2016 |
+| 1. | TEKNOFEST Savaşan İHA | 2022 |
+| 1. | TEKNOFEST TÜBİTAK Uluslararası İHA | 2018 |
+| 1. | SAE Aero Design East (ABD) | 2017 |
+| 2. | TEKNOFEST Sürü İHA | 2020 |
+| 2. | Future Flight Design | 2015 |
+| 3. | TEKNOFEST Karma Sürü Simülasyon | 2022 |
+| 3. | SAE Aero Design (genel sıralama) | 2016 |
 
 <details>
-<summary><b>Diğer sonuçlar</b></summary>
+<summary>Diğer sonuçlar</summary>
 <br>
 
 | Yıl | Yarışma | Sonuç |
@@ -99,13 +95,13 @@ Anatolia Aero Design, Eskişehir Teknik Üniversitesi öğrencilerinin insansız
   </tr>
 </table>
 
-<p align="center"><a href="https://anatoliaaerodesign.vercel.app/filo"><b>Filonun tamamı →</b></a></p>
+<p align="center"><a href="https://anatoliaaerodesign.vercel.app/filo">Filonun tamamı</a></p>
 
 ## Yazılım
 
 Yazılım ekibi, takımın hava araçları için otonom uçuş yazılımını, görüntü işlemeyi ve yer istasyonunu geliştirir. Tasarım, aviyonik ve uçuş ekipleriyle birlikte çalışır; aynı altyapı filodaki farklı uçaklara uyarlanır.
 
-| Alan | Ne işe yarar | Kullandıklarımız |
+| Alan | İş | Kullandıklarımız |
 |---|---|---|
 | Otonom uçuş | Görev yazılımı, güdüm ve uçuş kontrolüyle haberleşme | ROS 2 Jazzy, C++, Python, ArduPilot, MAVLink, MAVROS |
 | Görüntü işleme | Kameradan algılama ve takip | YOLO, OpenCV, TensorRT, NVIDIA Jetson |
@@ -116,7 +112,7 @@ Yazılıma yeni katılanlar [aad-quests](https://github.com/Anatolia-Aero-Design
 
 ## Ekiplerimiz
 
-| Ekip | Ne yapar? |
+| Ekip | İş |
 |---|---|
 | **Yazılım** | Otonom görev yazılımı, görüntü işleme ve yer istasyonu |
 | **Tasarım** | Aerodinamik tasarım, 3B modelleme ve performans analizi |
@@ -125,7 +121,7 @@ Yazılıma yeni katılanlar [aad-quests](https://github.com/Anatolia-Aero-Design
 | **Yapısal** | Üretim, montaj ve mekanik entegrasyon |
 | **Sosyal Medya ve Sponsorluk** | Tanıtım, kurumsal kimlik ve sponsor ilişkileri |
 
-## Bize katıl, bize ulaş
+## İletişim
 
 - **ESTÜ öğrencisiysen:** [takıma katıl](https://anatoliaaerodesign.vercel.app/katil)
 - **Destek olmak istersen:** [sponsorluk bilgileri](https://anatoliaaerodesign.vercel.app/sponsorluk)
@@ -136,6 +132,6 @@ Yazılıma yeni katılanlar [aad-quests](https://github.com/Anatolia-Aero-Design
 
 ### In English
 
-Anatolia Aero Design is the student unmanned-aircraft team of Eskişehir Technical University, Türkiye. Since 2011 we have designed, built and flown our own aircraft, from aerodynamics and composite structures to avionics and autonomous flight software. We compete nationally and internationally. First-place results include **TEKNOFEST Fighter UAV (2022)**, **TEKNOFEST TÜBİTAK International UAV (2018)** and **SAE Aero Design East (2017)**.
+Anatolia Aero Design is the student unmanned-aircraft team of Eskişehir Technical University, Türkiye. Since 2011 we have designed, built and flown our own aircraft, from aerodynamics and composite structures to avionics and autonomous flight software. We compete nationally and internationally. First-place results include TEKNOFEST Fighter UAV (2022), TEKNOFEST TÜBİTAK International UAV (2018) and SAE Aero Design East (2017).
 
 The software group builds autonomy, computer vision and the ground station with ROS 2, ArduPilot, YOLO and Gazebo, and adapts that work across the fleet. See our [website](https://anatoliaaerodesign.vercel.app/), or email [anatoliaaerodesign@gmail.com](mailto:anatoliaaerodesign@gmail.com).
